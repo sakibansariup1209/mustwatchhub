@@ -19,7 +19,7 @@ const MASTER_CONTROLS = {
 };
 
 // গ্লোবাল স্মার্টলিংক অ্যাড ইউআরএল
-const GLOBAL_SMARTLINK_URL = "https://www.profitableratecpmnetwork.com/c28mxiz7m?key=421e28003716b387dcf6454491b89ce3";
+const GLOBAL_SMARTLINK_URL = "https://directyp.org/4/421e28003716b387dcf6454491b89ce3";
 
 // ==========================================
 // 🔑 TMDB API CONFIG & HELPER ENGINE
@@ -494,7 +494,7 @@ function renderServerButtons() {
 //     }
 
 //     // 🚀 নতুন সার্ভার সিলেক্ট করলে অ্যাড ওপেন হবে এবং নতুন সার্ভার লোড হবে
-//     const smartAdLink = "https://www.profitableratecpmnetwork.com/c28mxiz7m?key=421e28003716b387dcf6454491b89ce3";
+//     const smartAdLink = "https://directyp.org/4/421e28003716b387dcf6454491b89ce3";
 //     window.open(smartAdLink, '_blank');
 
 //     document.querySelectorAll('.server-btn').forEach(b => b.classList.remove('active'));
@@ -524,7 +524,7 @@ function playServer(rawUrl, btnElement, serverKey) {
 
     // 🚀 MASTER_CONTROLS চেক করে স্পন্সর অ্যাড ওপেন হবে
     if (MASTER_CONTROLS.ENABLE_SERVER_CHANGE_AD) {
-        const smartAdLink = "https://www.profitableratecpmnetwork.com/c28mxiz7m?key=421e28003716b387dcf6454491b89ce3";
+        const smartAdLink = "https://directyp.org/4/421e28003716b387dcf6454491b89ce3";
         window.open(smartAdLink, '_blank');
     }
 
@@ -2221,7 +2221,7 @@ function cancelUnlockCategory(e) {
 function handleUnlockCategoryAdClick(e) {
     if (e && e.target && e.target.closest('button')) return;
 
-    const smartAdLink = "https://www.profitableratecpmnetwork.com/c28mxiz7m?key=421e28003716b387dcf6454491b89ce3";
+    const smartAdLink = "https://directyp.org/4/421e28003716b387dcf6454491b89ce3";
     window.open(smartAdLink, '_blank');
 
     catUnlockClicksDone++;
@@ -2297,7 +2297,7 @@ function handleNativePopupAdClick(e) {
     // যদি ক্লোজ বাটনে ক্লিক পড়ে তবে বিজ্ঞাপনের কাউন্ট হবে না
     if (e && e.target && e.target.closest('button')) return;
 
-    const smartAdLink = currentItem?.downloadUrl1 || "https://www.profitableratecpmnetwork.com/c28mxiz7m?key=421e28003716b387dcf6454491b89ce3";
+    const smartAdLink = currentItem?.downloadUrl1 || "https://directyp.org/4/421e28003716b387dcf6454491b89ce3";
     window.open(smartAdLink, '_blank');
 
     nativeAdClicksDone++;
@@ -2431,7 +2431,7 @@ function handleNativePopupAdClick(e) {
     // যদি ক্লোজ বাটনে ক্লিক পড়ে তবে বিজ্ঞাপনের কাউন্ট হবে না
     if (e && e.target && e.target.closest('button')) return;
 
-    const smartAdLink = currentItem?.downloadUrl1 || "https://www.profitableratecpmnetwork.com/c28mxiz7m?key=421e28003716b387dcf6454491b89ce3";
+    const smartAdLink = currentItem?.downloadUrl1 || "https://directyp.org/4/421e28003716b387dcf6454491b89ce3";
     window.open(smartAdLink, '_blank');
 
     nativeAdClicksDone++;
